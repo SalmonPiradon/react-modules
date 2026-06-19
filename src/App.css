@@ -198,14 +198,69 @@ main {
   padding: 100px;
 }
 
-#faq ul {
-  display: flex;
-  gap: 20px;
-  flex-direction: column;
-  align-items: flex-end;
-  text-align: left;
-  list-style-type: none;
+#faq h1 {
+  margin-bottom: 0;
+}
+
+.faq-accordion {
   width: 70%;
+  text-align: left;
+}
+
+.faq-accordion-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.faq-accordion-item:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.faq-accordion-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 0;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 400;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.faq-accordion-trigger:hover,
+.faq-accordion-trigger:focus,
+.faq-accordion-trigger:focus-visible {
+  background: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+.faq-accordion-question {
+  flex: 1;
+  text-align: left;
+  line-height: 1.5;
+}
+
+.faq-accordion-indicator {
+  flex-shrink: 0;
+  color: #fff;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.faq-accordion-content {
+  overflow: hidden;
+}
+
+.faq-accordion-answer {
+  padding-bottom: 20px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: left;
 }
 
 /* Footer Section */
